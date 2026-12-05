@@ -480,7 +480,7 @@ MATRIZ_2023 = {
         "EME405T": {"nome": "Resistência dos Materiais", "req": ["EME303"]},
         "IEM405P": {"nome": "Resistência dos Materiais - Experimental", "req": ["EME303"]},
         "MAT013": {"nome": "Probabilidade e Estatística", "req": ["MAT00B"]},
-        "MAT00E": {"nome": "Equações Diferenciais B", "req": ["MAT00D"]},
+        "MAT00E": {"nome": "Equações Diferenciais B", "req": ["MAT00D", "MAT00N"]},
         "EMT070": {"nome": "Materiais e Ambiente", "req": []},
         "QUI105": {"nome": "Química Analítica", "req": ["QUI212"]},
         "QUI115": {"nome": "Química Analítica Experimental", "req": ["QUI212"]},
